@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: "Gilroy"; */
+}
+body,html{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: #FFFFFF;
+}
+nav{
+    width: 100%;
+    height: 8%;
+    /* background-color: burlywood; */
+    display: flex;
+    align-items: center;
+    position: relative;
+   
+}
+#nav1{
+    align-items: center;
+    width: fit-content;
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    margin-left: 25px;
+
+}
+#nav1 h4{
+    font-size: 16px;
+    font-weight: 500;
+}
+#nav2 img{
+    background-color: white;
+}
+#nav1 h4:hover{
+    cursor: pointer;
+    border-bottom: 1px solid black;
+}
+#nav2{
+    align-items: center;
+    width: fit-content;
+    /* background-color: red; */
+    display: flex;
+    gap: 18px;
+    right: 0;
+    position: absolute;
+     margin-right: 25px;
+    
+}
+#nav2 h4{
+    font-size: 14px;
+    font-weight: 500;
+}
+#nav2 h4:hover{
+    cursor: pointer;
+    border-bottom: 1px solid black;
+}
+#box{
+    width: 100%;
+    height: 90%;
+    justify-content: center;
+    position: relative;
+    /* background-color: blue; */
+}
+#box #logo{
+    /* background-color: blue; */
+    height: 20%;
+    left: 25%;
+    width: calc(100% - 50%);
+    display:flex ;
+    position: absolute;
+    top: 15.5%;
+   justify-content: center;
+   align-items: center;
+   /* bottom: 0; */
+    
+}
+#box #logo img{
+    width: 37%;
+    height: 69%;
+}
+#box-middle{
+    width: 100%;
+    height: 80px;
+    /* background-color: rgb(255, 0, 119); */
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    top: 35%;
+}
+ #search_pannel{
+    width: 38%;
+    height: 58%;
+    /* background-color: beige; */
+    position: absolute;
+    border-radius: 30px;
+     box-shadow: 1px 1px 8px rgba(208, 205, 205, 0.84);
+     display: flex;
+     gap: 10px;
+}
+#search_pannel:hover{
+    cursor: pointer;
+    box-shadow: 0px 2px 14px rgba(95, 92, 92, 0.498);
+}
+#icon1{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+#icon2{
+    display: flex;
+    align-items: center;
+    right: 0;
+    position: absolute;
+    /* background-color: red; */
+    gap: 25px;
+    padding: 15px;
+}
+#box-bottom{
+    width: 100%;
+    height: 10%;
+    /* background-color: red; */
+    top: 45%;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 13px;
+
+}
+#box-bottom button{
+    padding: 13px;
+    border-radius: 5px;
+    background-color: #F8F9FA;
+    font-size: 14px;
+    cursor: pointer;
+    border: #F8F9FA;
+    font-weight: 100;
+}
+#box-bottom button:hover{
+    box-shadow: 0px 0px 2px rgba(79, 77, 77, 0.498);
+}
+#bottom{
+    height: 8.5%;
+    width: 100%;
+    top: 56%;
+    position: absolute;
+    /* background-color: red; */
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+#bottom h5{
+    font-weight: 100;
+    font-size: 14px;
+    
+}
+#bottom h6{
+    color: #1A0DAB;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+#bottom h6:hover{
+    border-bottom: 1px solid  #1A0DAB ;
+    cursor: pointer;
+}
+#last{
+    width: 100%;
+    height: 13%;
+    /* background-color: red; */
+    position: absolute;
+    bottom: -2%;
+}
+.last1{
+    /* border: 1px solid black; */
+     box-shadow: 0px 0px 2px rgba(79, 77, 77, 0.498);
+    width: 100%;
+    height:50% ;
+    background-color: #F2F2F2;
+    align-items: center;
+    display: flex;
+    padding: 0 30px;
+    
+}
+#last-centere{
+    width: fit-content;
+    height: 40%;
+    /* background-color: red; */
+}
+#last-centere h4{
+    font-size: 16px;
+    font-weight: 300;
+    
+}
+#last-left{
+    display: flex;
+    gap: 30px;
+}
+#last-left h4{
+    font-size: 16px;
+    font-weight: 300;
+}
+#last-left h4:hover{
+    border-bottom: 1px solid black;
+    cursor: pointer;
+}
+#last-right{
+    display: flex;
+    right: 30px;
+    position: absolute;
+    gap: 30px;
+}
+#last-right h4{
+    font-size: 16px;
+    font-weight: 300;
+
+}
+#last-right h4:hover{
+    border-bottom: 1px solid black;
+    cursor: pointer;
+}
